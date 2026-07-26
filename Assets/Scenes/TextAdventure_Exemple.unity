@@ -463,7 +463,7 @@ MonoBehaviour:
   character2: {fileID: 634454803}
   storyBackground: {fileID: 1774881898}
   storyImageAnimator: {fileID: 1410195647}
-  inkJSONAsset: {fileID: 4900000, guid: 18a73ae40523d6f4a846ccba2a97ba78, type: 3}
+  inkJSONAsset: {fileID: 4900000, guid: 38a5c308077913a439a320fda42e2755, type: 3}
   imagesPath: 
   animationsPath: Assets/StreamingAssets/images
   typeDelay: 0.05
@@ -686,7 +686,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 1, y: 0.8362653}
-  m_AnchoredPosition: {x: 0.000061035156, y: 0}
+  m_AnchoredPosition: {x: 0.00012207031, y: 0}
   m_SizeDelta: {x: 0.00012207031, y: -0.000011444092}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &634454802
@@ -1520,7 +1520,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00012207031, y: -60.00009}
+  m_AnchoredPosition: {x: 0.00024414062, y: -60.000122}
   m_SizeDelta: {x: 0, y: -114.709946}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1410195647
@@ -1717,7 +1717,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00012207031, y: -83.61987}
+  m_AnchoredPosition: {x: 0.00024414062, y: -83.61975}
   m_SizeDelta: {x: 0, y: -161.9495}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1526679262
@@ -1814,7 +1814,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0.5, y: 0.79800004}
-  m_AnchoredPosition: {x: 0.000061035156, y: 15.322479}
+  m_AnchoredPosition: {x: 0, y: 15.32251}
   m_SizeDelta: {x: -0.00012207031, y: 30.644936}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1651956356
